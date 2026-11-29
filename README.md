@@ -1,6 +1,6 @@
 # DVMeta-DDIE
 
-This repository contains the PyTorch implementation of **Task-Adaptive Dual-View Metric Learning for Few-Shot Drug–Drug Interaction Event Prediction**.
+This repository contains the PyTorch implementation of **Task-Adaptive Dual-View Representation Learning for Few-Shot Drug–Drug Interaction Event Prediction**.
 
 DVMeta-DDIE integrates HyperbolicGIN-based molecular feature extraction, structural association modeling with learnable hypernodes, class prototype calibration, and relation metric learning to predict unseen drug–drug interaction events in few-shot settings.
 
